@@ -7,5 +7,3 @@ Download the `.deb` file from the latest release, then install it on Debian or U
 ```bash
 sudo apt install ./structura-desktop_<version>_amd64.deb
 ```
-
-The Structura application source is maintained separately.
